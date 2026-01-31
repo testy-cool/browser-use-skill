@@ -18,10 +18,10 @@ This skill provides Claude with the patterns, API knowledge, and best practices 
 
 ```bash
 # Windows
-git clone https://github.com/anthropics/browser-use-skill.git %USERPROFILE%\.claude\plugins\browser-use-skill
+git clone https://github.com/testy-cool/browser-use-skill.git %USERPROFILE%\.claude\plugins\browser-use-skill
 
 # macOS/Linux
-git clone https://github.com/anthropics/browser-use-skill.git ~/.claude/plugins/browser-use-skill
+git clone https://github.com/testy-cool/browser-use-skill.git ~/.claude/plugins/browser-use-skill
 ```
 
 ### Option 2: Add as a plugin (coming soon)
