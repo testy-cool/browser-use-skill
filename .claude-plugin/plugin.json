@@ -1,0 +1,15 @@
+{
+  "name": "browser-use-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill for writing browser automation code with the browser-use Python library. Covers web scraping, form filling, authentication, and dynamic content handling.",
+  "author": "Community",
+  "repository": "https://github.com/vlad/browser-use-skill",
+  "keywords": [
+    "browser-use",
+    "web-scraping",
+    "browser-automation",
+    "playwright",
+    "selenium",
+    "headless-browser"
+  ]
+}

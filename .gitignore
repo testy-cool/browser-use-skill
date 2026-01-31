@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Browser data (don't commit user sessions)
+*.json
+!plugin.json
+cookies/
+browser_data/
+downloads/
+
+# Logs
+*.log
+debug.log
+
+# Environment
+.env
+.env.local
